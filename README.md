@@ -1,4 +1,4 @@
-# ❤️ Heart Disease Prediction using Machine Learning
+# Heart Disease Prediction using Machine Learning
 
 ## Overview
 This project aims to predict the likelihood of heart disease in a patient using Machine Learning techniques. By analyzing various health parameters such as age, blood pressure, cholesterol levels, heart rate, and other medical attributes, the model assists in early risk assessment and supports healthcare decision-making.
